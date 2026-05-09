@@ -1,0 +1,29 @@
+# Dataset and Results
+Indian/
+isl_results/
+isl_result_fixed/
+test_images/
+*.pth
+*.png
+*.txt
+
+# Python Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
